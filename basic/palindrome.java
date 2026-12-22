@@ -1,3 +1,4 @@
+package basic;
 class Solution {
     public boolean isPalindrome(int x) {
        int rem,rev=0;
